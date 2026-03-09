@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio</title>
+
+<style>
+body {
+  font-family: sans-serif;
+  margin: auto;
+  padding: 40px;
+  line-height: 1.6;
+  max-width: 900px;
+}
+
+h1 {
+  font-size: 32px;
+  margin-bottom: 5px;
+}
+
+.intro{
+  max-width:600px;
+  margin-top:15px;
+  font-size:14px;
+  color:#555;
+}
+
+.subtitle {
+  color: gray;
+  margin-bottom: 40px;
+}
+
+.section {
+  margin-top: 80px;
+  margin-bottom: 60px;
+}
+
+.illustration-images {
+  display: flex;
+  gap: 20px;
+}
+
+.illustration-images img {
+  width: 300px;
+  height: auto;
+  display: block;
+}
+
+.design-images {
+  display: flex;
+  gap: 20px;
+}
+
+.design-images img {
+  width: 300px;
+  height: auto;
+  object-fit: contain;
+  display: block;
+}
+
+.en {
+  font-size: 16px;
+  color: gray;
+}
+
+.work-text {
+  margin-top: 15px;
+  font-size: 13px;
+  line-height: 1.6;
+  color: #444;
+}
+
+.work-item {
+  margin-bottom: 40px;
+}
+
+h4 {
+  margin-top: 30px;
+  margin-bottom: 10px;
+  font-size: 16px;
+}
+
+.contact {
+  margin-top: 80px;
+}
+
+.contact-text {
+  font-size: 14px;
+  color: #555;
+}
+
+.contact-mail {
+  font-size: 14px;
+  margin-top: 10px;
+}
+
+/* スマホ対応（レスポンシブ） */
+@media screen and (max-width: 768px) {
+
+  body {
+    padding: 10px;
+  }
+
+}
+
+/* 画像を画面幅に合わせる */
+img{
+  max-width:100%;
+  height:auto;
+}
+
+/* PCでは横並び */
+.work-images{
+  display:flex;
+  gap:20px;
+  flex-wrap:wrap;
+}
+
+/* スマホでは縦並び */
+@media (max-width:768px){
+  .work-images{
+    flex-direction:column;
+  }
+}
+
+/* スマホ表示 */
+@media (max-width:768px){
+
+  .illustration-images,
+  .design-images{
+    flex-direction:column;
+  }
+
+  .illustration-images img,
+  .design-images img{
+    width:100%;
+  }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<h1>林絵美
+<span class="en">Emi HAYASHI</span>
+</h1>
+<p class="subtitle">illustrator / Designer</p>
+
+<div class="intro">
+<p>
+イラストレーター / デザイナーとして約20年活動。<br>
+医療福祉・児童教育分野を中心に、伝わりやすさと安心感を重視したビジュアル制作を行っています。<br>
+企業案件ではSNS用画像や販促物制作など、用途に応じたデザイン制作を行っています。
+</p>
+</div>
+
+<div class="section">
+<h2>Works</h2>
+
+<h3>Illustration</h3>
+<div class="work-item">
+<h4>ダイハツ 卓上カレンダーイラスト</h4>
+<div class="illustration-images">
+  <img src="illust01.jpg">
+  <img src="illust02.jpg">
+  <img src="illust03.jpg">
+</div>
+<p class="work-text">
+  制作内容：卓上カレンダー用イラスト<br>
+  クライアント：ダイハツ工業株式会社  <br>
+  制作目的：顧客向け販促物  <br>
+  使用ツール：Photoshop
+  </p>
+
+</div>
+
+<div class="work-item">
+<h4>富士薬品 冊子用イラスト</h4>
+<div class="illustration-images">
+  <img src="illust2-1.jpg">
+  <img src="illust2-2.jpg">
+  <img src="illust2-3.jpg">
+  </div>
+<p class="work-text">
+  制作内容：企業冊子特集ページイラスト<br>
+  クライアント：富士薬品  <br>
+  制作目的：顧客向け冊子  <br>
+  使用ツール：Photoshop
+  </p>
+
+</div>
+
+<h3>Design</h3>
+
+<div class="work-item">
+<h4>ホテルイベント告知デザイン</h4>
+  <div class="design-images">
+    <img src="Design1-1.jpg">
+    <img src="Design1-2.jpg">
+  </div>
+
+  <p class="work-text">
+    クライアント：ホテル<br>
+    ターゲット：30〜40代女性<br>
+    制作目的：イベント告知デザイン(ポスター・チラシ・バナー広告）<br>
+    工夫した点：写真を主役に余白を意識し、上質な雰囲気を表現。<br>
+    使用ツール：Photoshop / Illustrator
+  </p>
+</div>
+
+<div class="work-item">
+ <div class="design-images">
+    <img src="Design2-1.jpg">
+    <img src="Design2-2.jpg">
+  </div>
+
+  <p class="work-text">
+    クライアント：ホテル<br>
+    ターゲット：30〜40代女性<br>
+    制作目的：イベント告知デザイン(ポスター・チラシ・バナー広告）<br>
+    工夫した点：インパクトとわかりやすさを重視したデザイン。<br>
+    使用ツール：Photoshop / Illustrator
+  </p>
+</div>
+
+<div class="section">
+<h2>Design Process</h2>
+
+<p class="work-text">
+制作では「目的」と「ターゲット」を整理した上でデザインを行っています。<br>
+ヒアリング内容をもとに情報設計を行い、写真や配色・余白のバランスを意識して制作します。<br>
+完成後も視認性や訴求力を確認し、必要に応じて改善を行います。
+</p>
+
+<ul class="work-text">
+<li>① 目的・ターゲット整理</li>
+<li>② 構成・ラフ作成</li>
+<li>③ デザイン制作</li>
+<li>④ 視認性・訴求力のチェック</li>
+</ul>
+
+</div>
+
+<div class="section">
+<h2>About</h2>
+<p class="work-text">
+大阪芸術大学デザイン学科卒業。<br>
+主に児童教育・医療福祉分野にてイラストレーター・デザイナーとして活動。<br>
+企業案件として、デザイン業務・公式LINE運営・販促物制作にも携わる。
+</p>
+</div>
+
+<div class="section">
+<h2>Skill</h2>
+<p>Adobe illustrator / Photoshop / Canva / 公式LINE / SNS / HTML / CSS </p>
+</div>
+
+<div class="section contact">
+<h2>Contact</h2>
+
+<p class="contact-text">
+お問い合わせは下記メールアドレスまでお願いいたします。
+</p>
+
+<p class="contact-mail">
+Email : emihayashi0317@gmail.com
+</p>
+
+</div>
+
+</body>
+</html>
